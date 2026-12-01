@@ -68,7 +68,7 @@
 		"@microsoft/eslint-formatter-sarif": "3.1.0",
 		"@rollup/plugin-node-resolve": "16.0.3",
 		"@tailwindcss/vite": "4.3.5",
-		"@types/node": "26.6.7",
+		"@types/node": "26.6.11",
 		"drizzle-kit": "1.0.0-rc.5",
 		"eslint": "10.15.0",
 		"eslint-config-prettier": "10.1.8",
