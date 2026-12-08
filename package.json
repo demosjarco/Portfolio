@@ -44,7 +44,7 @@
 	},
 	"engines-annotation": "Mostly required by sharp which needs a Node-API v9 compatible runtime",
 	"dependencies": {
-		"@fontsource/noto-sans": "5.3.0",
+		"@fontsource/noto-sans": "5.3.1",
 		"@hono/zod-validator": "0.9.1",
 		"@qwikest/icons": "0.0.13",
 		"@urql/core": "6.0.3",
